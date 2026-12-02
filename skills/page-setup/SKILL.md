@@ -37,13 +37,12 @@ If the page already has content, skip the interview and review it.
 - **A description that does a job.** One or two lines: what they make and for
   whom, or what is new. No list of hashtags. Under 160 characters reads well on
   a phone.
-- **The name.** Their creator name, as people search for it. Empty shows their
-  Bluesky display name.
+- **The name.** Their creator name, as people search for it.
 
 ## Making the changes
 
-- Name and description: `update_profile`. Leaving `description` out keeps it;
-  `useBlueskyDescription: true` goes back to the Bluesky one.
+- Name and description: `update_profile` (`displayName`, `description`). Only
+  the fields given change; `hideDescription: true` shows no description.
 - New links: `add_link` (`to: "top"` or `before`/`after` another link's id).
 - Changing one: `update_link`. Reordering: `move_link`.
 - **18+ links**: `adult: true` asks visitors their age before the link opens.
